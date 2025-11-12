@@ -1,0 +1,137 @@
+---
+title: 逃离鸭科夫更新日志 V1.1.6
+description: 逃离鸭科夫 V1.1.6 版本更新日志，包含武器平衡调整、天赋优化、物品堆叠上限提升、新武器大剑鱼、MOD功能增强等多项更新和修复。
+slug: changelog-v1-1-6
+tags: changelog, update, game-update, escape-from-duckov
+publishedAt: '2025-11-06T20:00:00.000Z'
+status: "published"
+isPinned: false
+---
+
+## 更新日志 V1.1.6
+
+本次更新带来了多项武器平衡调整、新内容添加、MOD功能增强以及重要的bug修复。
+
+---
+
+## 更新内容
+
+### 武器平衡调整
+
+- **狙击枪射程提升**：所有狙击枪以及M107的基础射程提高2m。
+
+- **瞄准镜优化**：
+  - 2倍镜：瞄准时间惩罚从0.12s降低到0.1s
+  - 4倍镜：瞄准时间惩罚从0.5s降低到0.3s，提高5%射程，15%最大腰射散布
+  - 8倍镜：瞄准时间惩罚从1s降低到0.6s，提高10%射程，25%最大腰射散布
+
+- **配件增强**：激光-快反现在额外提高15%射程以及20%最大腰射散布，降低13%瞄准最大散布
+
+- **穿透能力调整**：
+  - 所有使用狙击子弹的枪械可以穿透一个敌人
+  - 使用马格南子弹的枪械可以穿透两个敌人
+
+- **连珠弓优化**：大幅提高了连珠弓瞄准下的精准度
+
+- **劣质弓优化**：缩短了劣质弓的换弹时间
+
+### 天赋系统
+
+- **狂战士天赋**：现在会降低10%的奔跑声音距离与10%的行走声音距离
+
+### 物品系统
+
+- **堆叠上限提升**：111种物品的堆叠上限提高（包括所有子弹、所有鱼等）
+
+- **罐装火药库存调整**：罐装火药蓝、绿、红的库存上限从8/8/4，提高到10/10/8
+
+- **物品来源信息**：物品增加了获取时的来源信息
+
+### 新内容
+
+- **新武器：大剑鱼**：新增近战武器大剑鱼，完成"任务：钓鱼之王"解锁（若已完成任务，在已完成任务处领取奖励后可购买）
+
+- **新增物品**：新增了一些物品
+
+- **新藏品**：增加了一个"阿鸭"藏品
+
+- **捏脸系统**：增加了一些捏脸部件，现在大家可以捏阿鸭啦~
+
+### 商人更新
+
+- **农场镇神秘商人**：现在售卖钥匙包
+
+- **零号区神秘商人**：现在售卖墨水
+
+### 游戏机制优化
+
+- **角色惯性**：角色惯性大幅减弱
+
+- **感知系统**：加快了感知数值变化时，视野扩散或者缩小的速度
+
+- **近战攻击**：近战攻击的贴身判定范围略微增加
+
+- **AI敌人强度**：校霸、问号怪对其他AI敌人的强度提升（对玩家没有影响）
+
+### 界面优化
+
+- **绑定按键**：绑定按键项目增加了恢复默认值按钮
+
+- **自提柜界面**：自提柜改为分页显示，界面改为分页的形式
+
+- **保险箱调整**：
+  - 增加了保险箱最低物品数量（1提升到2）
+  - 现在保险箱中也有概率出现"收藏品"类型物品
+
+### 特殊功能
+
+- **碳酸危鸭**：现在可以切换颜色模式了
+
+### 场景优化
+
+- **碰撞优化**：几个不太舒服的场景碰撞优化
+
+### MOD相关功能增强
+
+- **强制BOSS生成**：调用 `LevelManager.forceBossSpawn=true;` 强制开启BOSS
+
+- **敌人生成数量控制**：调用 `LevelManager.enemySpawnCountFactor=2;` 让敌人生成数量加倍，数字可调
+
+- **房顶隐藏功能控制**：MOD作者现在可以关闭房顶隐藏功能，只需修改静态变量 `OcclusionFadeManager.FadeEnabled=false`
+
+- **物品系统API**：
+  - `ItemAssetsCollection.GetPrefab(int typeID)` 将优先返回dynamic entry
+  - `ItemAssetsCollection.TryGetDynamicEntry(...)` 改为public
+
+- **物品拾取事件**：增加了 `InteractablePickup.OnPickupSuccess` 事件，物品被捡起时触发
+
+---
+
+## 修复内容
+
+- **图纸显示修复**：图纸：行军背包MAX现在会在图鉴中正常显示
+
+- **伤害系统修复**：风暴生物现在会正确地造成空间伤害，空间减伤会正常生效
+
+- **子弹消失bug修复**：修复尿素袋中卸除子弹，子弹会消失的bug
+
+- **描述修复**：修复了硬化针描述的问题
+
+- **点燃效果修复**：TOZ-66龙息现在可以正确地造成点燃
+
+- **界面bug修复**：修复在背包界面按P会让消隐功能失效的问题
+
+---
+
+## 神秘代码
+
+【——阿鸭不语，只是一味发送神秘代码。这串代码似乎可以在某些地方派上用场。】
+
+```json
+{"savedSetting":false,"headSetting":{"mainColor":{"r":1,"g":1,"b":1,"a":1},"headScaleOffset":-0.051,"foreheadHeight":0.093,"foreheadRound":1},"hairID":17,"hairInfo":{"radius":0,"color":{"r":0.475,"g":0.333,"b":0.282,"a":1},"height":0,"heightOffset":0,"scale":1,"twist":0,"distanceAngle":0,"leftRightAngle":0},"eyeID":1,"eyeInfo":{"radius":0.23,"color":{"r":0,"g":0,"b":0,"a":1},"height":0.096,"heightOffset":0,"scale":0.397,"twist":68.089,"distanceAngle":8.698,"leftRightAngle":0},"eyebrowID":9,"eyebrowInfo":{"radius":0.23,"color":{"r":0,"g":0,"b":0,"a":1},"height":0.104,"heightOffset":0.096,"scale":2.104,"twist":32.339,"distanceAngle":17.923,"leftRightAngle":0},"mouthID":32,"mouthInfo":{"radius":0.23,"color":{"r":0.976,"g":0.659,"b":0.145,"a":1},"height":0.012,"heightOffset":0,"scale":0.989,"twist":0,"distanceAngle":0,"leftRightAngle":0},"tailID":0,"tailInfo":{"radius":0,"color":{"r":1,"g":0.735,"b":0.231,"a":1},"height":0,"heightOffset":0,"scale":1,"twist":0,"distanceAngle":0,"leftRightAngle":0},"footID":4,"footInfo":{"radius":0,"color":{"r":1,"g":0.403,"b":0.203,"a":1},"height":0,"heightOffset":0,"scale":1.257,"twist":0,"distanceAngle":0,"leftRightAngle":0},"wingID":3,"wingInfo":{"radius":0,"color":{"r":0,"g":0,"b":0,"a":1},"height":0,"heightOffset":0,"scale":0.664,"twist":0,"distanceAngle":0,"leftRightAngle":0}}
+```
+
+---
+
+感谢各位玩家的支持！祝游戏愉快！
+

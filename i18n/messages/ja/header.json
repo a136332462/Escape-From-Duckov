@@ -1,0 +1,54 @@
+{
+  "Header": {
+    "more": "もっと",
+    "links": [
+      {
+        "name": "百科図鑑",
+        "href": "/archive",
+        "items": [
+          {
+            "name": "アイテム図鑑",
+            "href": "/archive/items",
+            "target": "_blank"
+          },
+          {
+            "name": "オペレーター図鑑",
+            "href": "/archive/operators",
+            "target": "_blank"
+          },
+          {
+            "name": "クリーチャー図鑑",
+            "href": "/archive/creatures",
+            "target": "_blank"
+          },
+          {
+            "name": "メカニズム図鑑",
+            "href": "/archive/mechanics",
+            "target": "_blank"
+          }
+        ]
+      },
+      {
+        "name": "マップ",
+        "href": "/maps"
+      },
+      {
+        "name": "実績",
+        "href": "/achievements"
+      },
+      {
+        "name": "実用的なヒント",
+        "href": "/articles"
+      },
+      {
+        "name": "FAQ",
+        "href": "#faq"
+      },
+      {
+        "name": "コーヒーをおごる",
+        "href": "https://buymeacoffee.com/quinn_sw",
+        "target": "_blank"
+      }
+    ]
+  }
+}

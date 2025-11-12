@@ -1,0 +1,54 @@
+{
+  "Header": {
+    "more": "更多",
+    "links": [
+      {
+        "name": "百科图鉴",
+        "href": "/archive",
+        "items": [
+          {
+            "name": "物品图鉴",
+            "href": "/archive/items",
+            "target": "_blank"
+          },
+          {
+            "name": "角色图鉴",
+            "href": "/archive/operators",
+            "target": "_blank"
+          },
+          {
+            "name": "生物图鉴",
+            "href": "/archive/creatures",
+            "target": "_blank"
+          },
+          {
+            "name": "机制图鉴",
+            "href": "/archive/mechanics",
+            "target": "_blank"
+          }
+        ]
+      },
+      {
+        "name": "地图",
+        "href": "/maps"
+      },
+      {
+        "name": "成就",
+        "href": "/achievements"
+      },
+      {
+        "name": "实用技巧",
+        "href": "/articles"
+      },
+      {
+        "name": "FAQ",
+        "href": "#faq"
+      },
+      {
+        "name": "请我喝杯咖啡",
+        "href": "https://buymeacoffee.com/quinn_sw",
+        "target": "_blank"
+      }
+    ]
+  }
+}

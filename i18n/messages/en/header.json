@@ -1,0 +1,54 @@
+{
+  "Header": {
+    "more": "More",
+    "links": [
+      {
+        "name": "Archive",
+        "href": "/archive",
+        "items": [
+          {
+            "name": "Items",
+            "href": "/archive/items",
+            "target": "_blank"
+          },
+          {
+            "name": "Operators",
+            "href": "/archive/operators",
+            "target": "_blank"
+          },
+          {
+            "name": "Creatures",
+            "href": "/archive/creatures",
+            "target": "_blank"
+          },
+          {
+            "name": "Mechanics",
+            "href": "/archive/mechanics",
+            "target": "_blank"
+          }
+        ]
+      },
+      {
+        "name": "Maps",
+        "href": "/maps"
+      },
+      {
+        "name": "Achievements",
+        "href": "/achievements"
+      },
+      {
+        "name": "Everyday Hacks",
+        "href": "/articles"
+      },
+      {
+        "name": "FAQ",
+        "href": "#faq"
+      },
+      {
+        "name": "Buy Me a Coffee",
+        "href": "https://buymeacoffee.com/quinn_sw",
+        "target": "_blank"
+      }
+    ]
+  }
+}

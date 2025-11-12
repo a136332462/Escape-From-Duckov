@@ -1,0 +1,23 @@
+{
+  "Feedback": {
+    "buttonText": "Feedback",
+    "hideTooltip": "Hide for 24 hours",
+    "modalTitle": "Provide Feedback",
+    "typeLabel": "Feedback Type",
+    "types": {
+      "suggestion": "Suggestion",
+      "bugReport": "Bug Report",
+      "featureRequest": "Feature Request",
+      "other": "Other"
+    },
+    "contentLabel": "Please enter your feedback content",
+    "contentPlaceholder": "Please describe your feedback in detail...",
+    "helpText": "Please provide a detailed description of your suggestions or issues encountered",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "submitting": "Submitting...",
+    "successMessage": "Thank you for your feedback! We'll review it soon.",
+    "errorMessage": "Please enter your feedback",
+    "submitError": "Failed to submit feedback"
+  }
+} 

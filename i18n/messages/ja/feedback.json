@@ -1,0 +1,23 @@
+{
+  "Feedback": {
+    "buttonText": "フィードバック",
+    "hideTooltip": "24時間非表示",
+    "modalTitle": "フィードバックを提供",
+    "typeLabel": "フィードバックタイプ",
+    "types": {
+      "suggestion": "提案",
+      "bugReport": "バグ報告",
+      "featureRequest": "機能リクエスト",
+      "other": "その他"
+    },
+    "contentLabel": "フィードバック内容を入力してください",
+    "contentPlaceholder": "詳細なフィードバックを記述してください...",
+    "helpText": "提案や遭遇した問題について詳細な説明を提供してください",
+    "cancel": "キャンセル",
+    "submit": "送信",
+    "submitting": "送信中...",
+    "successMessage": "フィードバックありがとうございます！すぐに確認いたします。",
+    "errorMessage": "フィードバックを入力してください",
+    "submitError": "フィードバックの送信に失敗しました"
+  }
+} 

@@ -1,0 +1,101 @@
+{
+  "Footer": {
+    "Copyright": "版权所有 © {year} Escape From Duckov。保留所有权利。",
+    "PrivacyPolicy": "隐私政策",
+    "TermsOfService": "条款与条件",
+    "Links": {
+      "groups": [
+        {
+          "title": "支持",
+          "links": [
+            {
+              "name": "百科图鉴",
+              "href": "/archive"
+            },
+            {
+              "name": "物品图鉴",
+              "href": "/archive/items",
+              "target": "_blank"
+            },
+            {
+              "name": "角色图鉴",
+              "href": "/archive/operators",
+              "target": "_blank"
+            },
+            {
+              "name": "生物图鉴",
+              "href": "/archive/creatures",
+              "target": "_blank"
+            },
+            {
+              "name": "机制图鉴",
+              "href": "/archive/mechanics"
+            },
+            {
+              "name": "地图",
+              "href": "/maps"
+            },
+            {
+              "name": "成就",
+              "href": "/achievements"
+            },
+            {
+              "name": "实用技巧",
+              "href": "/articles"
+            },
+            {
+              "name": "请我喝杯咖啡",
+              "href": "https://buymeacoffee.com/quinn_sw",
+              "target": "_blank"
+            }
+          ]
+        },
+        {
+          "title": "语言",
+          "links": [
+            {
+              "href": "/en",
+              "name": "English",
+              "useA": true
+            },
+            {
+              "href": "/zh",
+              "name": "简体中文",
+              "useA": true
+            },
+            {
+              "href": "/ja",
+              "name": "日本語",
+              "useA": true
+            }
+          ]
+        },
+        {
+          "title": "友情链接",
+          "links": [
+            {
+              "href": "https://blacksscreen.com",
+              "name": "BlackScreen",
+              "target": "_blank"
+            },
+            {
+              "href": "https://www.timestampcameras.com",
+              "name": "时间戳相册网页版",
+              "target": "_blank"
+            },
+            {
+              "href": "https://allmcp.org",
+              "name": "全球最全MCP服务",
+              "target": "_blank"
+            },
+            {
+              "href": "https://www.gagcalculatortool.com",
+              "name": "花园种植计算器",
+              "target": "_blank"
+            }
+          ]
+        }
+      ]
+    }
+  }
+} 

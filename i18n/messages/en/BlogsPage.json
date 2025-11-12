@@ -1,0 +1,39 @@
+{
+  "title": "Escape From Duckov Articles",
+  "emptyState": {
+    "title": "No blog posts",
+    "description": "We are creating exciting content, please stay tuned!"
+  },
+  "FAQ": {
+    "title": "Frequently Asked Questions",
+    "description": "Common questions about Escape From Duckov gameplay, strategies, tips, and frequently asked questions",
+    "items": [
+      {
+        "question": "What kind of game is Escape From Duckov?",
+        "answer": "Escape From Duckov is a PVE top-down extraction shooter game with a duck theme. Players need to scavenge for resources, build hideouts, and upgrade gear in the world of Duckov, starting from nothing and gradually becoming stronger. The game features cartoon 3D rendering technology, combining intense tactical shooting, resource gathering, and base building elements. Facing hostile ducks, players must find ways to survive or successfully escape."
+      },
+      {
+        "question": "How do I start playing? What should beginners pay attention to?",
+        "answer": "As a beginner, it's recommended to first familiarize yourself with basic controls and game mechanics. Initially, prioritize collecting basic resources (food, medical supplies, weapon attachments, etc.) and avoid rushing into dangerous areas. Learn to use terrain for cover and plan extraction routes wisely. Start by completing simple missions to gain experience and equipment, gradually improving your character's abilities. Remember: survival is more important than combat, and choosing to retreat when necessary is a wise decision."
+      },
+      {
+        "question": "How do I effectively collect resources and upgrade equipment?",
+        "answer": "Resource collection is one of the core gameplay mechanics. Prioritize exploring marked resource points, but always be aware of enemies around you. It's recommended to carry sufficient backpack space and prioritize collecting rare materials and weapon attachments. When upgrading equipment, first improve weapon damage and accuracy, then protective gear. The hideout's workbench can be used for crafting and modifying equipment - make full use of these facilities to greatly improve efficiency. Regularly organize your stash and sell unnecessary items for currency."
+      },
+      {
+        "question": "What are some tips for hideout construction?",
+        "answer": "Your hideout is your safe base, and proper construction is crucial. Prioritize building resource production facilities (such as farms and workbenches), which can continuously provide resources and equipment upgrade capabilities. Next, build defensive facilities to prevent enemy raids. Plan space layout wisely, placing related facilities together to improve efficiency. As your level increases, gradually unlock higher-tier buildings. Remember: your hideout level directly affects the equipment tier you can craft and storage capacity."
+      },
+      {
+        "question": "What are some practical combat tactics?",
+        "answer": "In combat, utilizing terrain and cover is key. Prioritize attacking enemy weak points, as different enemies have different tactical patterns. Keep moving - don't stand still and become a target. Use grenades and special items wisely, as they can turn the tide at critical moments. If you're running low on ammo or health, retreat to safe areas in time. Learn to identify positions by sound - enemy footsteps and gunfire can help you predict their location. In team cooperation, assign roles wisely, with some providing suppressive fire and others flanking."
+      },
+      {
+        "question": "What is the game's objective? How do I make progress?",
+        "answer": "The main objective of the game is to survive and escape the world of Duckov. Gain experience and rewards by completing missions, defeating enemies, and collecting resources. Complete main story missions to advance the plot and unlock new areas and content. Achieve various achievements for additional rewards. Gradually upgrade your equipment and hideout to improve character abilities. The ultimate goal is to gather enough resources and strength to find a way to escape Duckov. The game features progressive difficulty, with challenges increasing as you grow stronger."
+      }
+    ]
+  }
+}
+
+

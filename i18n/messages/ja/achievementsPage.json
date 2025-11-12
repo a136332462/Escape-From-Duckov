@@ -1,0 +1,140 @@
+{
+  "achievementsPage": {
+    "title": "エスケープ フロム ダッコフ 実績",
+    "subtitle": "チャレンジを完了して実績を解除し、エスケープ フロム ダッコフ での進捗を披露します",
+    "viewStats": "今すぐ探索",
+    "stats": {
+      "total_achievements": "総実績数",
+      "xp20_achievements": "20 XP 実績",
+      "xp15_achievements": "15 XP 実績",
+      "with_description": "説明あり"
+    },
+    "filters": {
+      "title": "フィルター",
+      "search_placeholder": "実績を検索...",
+      "xp": "XP ポイント",
+      "all_xp": "すべての XP",
+      "clear": "フィルターをクリア",
+      "no_results": "条件に一致する実績が見つかりません。"
+    },
+    "all_achievements": {
+      "title": "すべての実績",
+      "view_details": "詳細を表示",
+      "points": "ポイント",
+      "unlock_rate": "解除率",
+      "description": "説明",
+      "no_description": "説明はありません",
+      "statistics": "統計",
+      "details": "詳細",
+      "unlock_rate_format": "{percentage}% のプレイヤーが解除"
+    },
+    "detail": {
+      "previous_achievement": "前の実績",
+      "next_achievement": "次の実績",
+      "no_previous_achievement": "前の実績なし",
+      "no_next_achievement": "次の実績なし",
+      "back_to_achievements": "実績リストに戻る"
+    },
+    "achievement_names": {
+      "Air Force Commander": "空軍司令官",
+      "All-Rounder": "オールラウンダー",
+      "Arms Dealer": "武器商人",
+      "Berserker": "ベルセルカー",
+      "Billy Billy": "ビリービリー",
+      "Cardio Training": "有酸素運動",
+      "District 9": "第9区",
+      "Do You Believe in Light": "光を信じますか",
+      "Entry Ticket": "入場券",
+      "Escape Alive": "生還",
+      "Escape Artist": "脱出の達人",
+      "Escape From Duckov": "エスケープ フロム ダッコフ",
+      "Expert Courier": "エキスパート配達員",
+      "Farm Town": "農場の町",
+      "Firearm Grandmaster": "銃器の達人",
+      "First Blood": "ファーストブラッド",
+      "First Class": "ファーストクラス",
+      "Fitness Coach": "フィットネスコーチ",
+      "Fresh Air": "新鮮な空気",
+      "Golden Sniper": "ゴールデンスナイパー",
+      "Game Master": "ゲームマスター",
+      "Grinder Sharpshooter": "グラインダー狙撃手",
+      "Gulu Gulu": "グルグル",
+      "Insect Nemesis": "昆虫の天敵",
+      "Judgment on Lordon": "ロードンへの審判",
+      "Kill Vida": "ビダを殺す",
+      "King of Fishing": "釣りの王",
+      "Koko Koko": "ココココ",
+      "Lab": "研究所",
+      "Marksman": "狙撃手",
+      "Mega Warehouse": "メガ倉庫",
+      "Middle Class": "中産階級",
+      "Millionaire": "百万長者",
+      "Modular": "モジュラー",
+      "Moving Target": "移動目標",
+      "Newcomer": "新参者",
+      "Nine Dragons Coffin": "九龍の棺",
+      "Overlord of Ground Zero": "グラウンドゼロの支配者",
+      "Pala Pala": "パラパラ",
+      "Passive Income": "不労所得",
+      "Porter": "ポーター",
+      "Pulu Pulu": "プルプル",
+      "Red cap, White Stalk": "赤い帽子、白い茎",
+      "School Bully": "学校のいじめっ子",
+      "Self-made Success": "自力で成功",
+      "Speedy Group Commander": "スピーディーグループ司令官",
+      "Star of Peace (Fake)": "平和の星（偽）",
+      "Storm Area": "嵐のエリア",
+      "Survivor": "生存者",
+      "Tech Expert": "技術専門家",
+      "Warehouse Area": "倉庫エリア",
+      "Wealth from All Sides": "あらゆる側面からの富",
+      "What a Surprise": "なんて驚き",
+      "Fully Armed": "完全武装"
+    },
+    "achievement_descriptions": {
+      "First Blood": "最初の敵を倒す。",
+      "Escape Artist": "バンカーに到達。",
+      "Fresh Air": "グラウンドゼロに到達。",
+      "Self-made Success": "貯蓄が10,000に到達。",
+      "Warehouse Area": "倉庫エリアに到達。",
+      "Farm Town": "農場の町に到達。",
+      "Middle Class": "貯蓄が100,000に到達。",
+      "Berserker": "ベルセルカーの才能を解除。",
+      "Porter": "ポーターの才能を解除。",
+      "Survivor": "生存者の才能を解除。",
+      "Mega Warehouse": "VIP倉庫拡張を解除。",
+      "Passive Income": "自動的にお金を稼げるようになりました。",
+      "Marksman": "狙撃手の才能を解除。",
+      "Lab": "研究所に到達。",
+      "Wealth from All Sides": "ブラックマーケットを最高レベルにアップグレード。",
+      "Millionaire": "貯蓄が1,000,000に到達。",
+      "Cardio Training": "有酸素運動を実施。",
+      "Firearm Grandmaster": "銃器の達人スキルを解除。",
+      "Escape From Duckov": "ゲームの終わりに到達。",
+      "Modular": "ダメージモジュールIIを解除。"
+    },
+    "FAQ": {
+      "title": "よくある質問",
+      "description": "エスケープ フロム ダッコフ の実績に関するよくある質問",
+      "items": [
+        {
+          "question": "実績を解除するにはどうすればよいですか？",
+          "answer": "実績は、ゲーム内の特定のチャレンジや目標を完了することで解除されます。各実績には、解除するために満たす必要がある独自の要件があります。"
+        },
+        {
+          "question": "実績は報酬を与えますか？",
+          "answer": "はい、各実績は XP ポイント（15 または 20 XP）を提供し、これらはゲーム内の全体的な進捗に貢献します。"
+        },
+        {
+          "question": "隠された実績とは何ですか？",
+          "answer": "隠された実績は、解除するまで説明や画像が表示されない特別な実績です。これらはゲームに驚きと発見の要素を追加します。"
+        },
+        {
+          "question": "実績の進捗を追跡できますか？",
+          "answer": "はい、このページですべての実績を表示でき、解除した実績とすべてのプレイヤー間の解除率を含みます。"
+        }
+      ]
+    }
+  }
+}
+

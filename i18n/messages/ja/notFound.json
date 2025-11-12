@@ -1,0 +1,9 @@
+{
+  "NotFound": {
+    "title": "ページが見つかりません",
+    "description": "お探しのページは存在しないか、移動されました。",
+    "returnHome": "ホームに戻る",
+    "autoRedirect": "{seconds} 秒後にホームページに自動リダイレクトします...",
+    "contactPrompt": "これが誤りだと思われる場合はご連絡ください："
+  }
+} 

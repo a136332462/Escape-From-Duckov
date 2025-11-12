@@ -1,0 +1,113 @@
+{
+  "Footer": {
+    "Copyright": "Copyright © {year} Escape From Duckov. All rights reserved.",
+    "PrivacyPolicy": "Privacy Policy",
+    "TermsOfService": "Terms of Service",
+    "Links": {
+      "groups": [
+        {
+          "title": "Support",
+          "links": [
+            {
+              "name": "Archive",
+              "href": "/archive"
+            },
+            {
+              "name": "Items",
+              "href": "/archive/items",
+              "target": "_blank"
+            },
+            {
+              "name": "Operators",
+              "href": "/archive/operators",
+              "target": "_blank"
+            },
+            {
+              "name": "Creatures",
+              "href": "/archive/creatures",
+              "target": "_blank"
+            },
+            {
+              "name": "Mechanics",
+              "href": "/archive/mechanics",
+              "target": "_blank"
+            },
+            {
+              "name": "Maps",
+              "href": "/maps"
+            },
+            {
+              "name": "Achievements",
+              "href": "/achievements"
+            },
+            {
+              "name": "Everyday Hacks",
+              "href": "/articles"
+            },
+            {
+              "name": "Buy Me a Coffee",
+              "href": "https://buymeacoffee.com/quinn_sw",
+              "target": "_blank"
+            }
+          ]
+        },
+        {
+          "title": "Languages",
+          "links": [
+            {
+              "href": "/en",
+              "name": "English",
+              "useA": true
+            },
+            {
+              "href": "/zh",
+              "name": "简体中文",
+              "useA": true
+            },
+            {
+              "href": "/ja",
+              "name": "日本語",
+              "useA": true
+            }
+          ]
+        },
+        {
+          "title": "Friends",
+          "links": [
+            {
+              "href": "https://blacksscreen.com",
+              "name": "BlackScreen",
+              "target": "_blank"
+            },
+            {
+              "href": "https://www.timestampcameras.com",
+              "name": "Timestamp Camera Web",
+              "target": "_blank"
+            },
+            {
+              "href": "https://allmcp.org ",
+              "name": "All MCP Services",
+              "target": "_blank"
+            },
+            {
+              "href": "https://www.gagcalculatortool.com",
+              "name": "Grow a Garden Calculator",
+              "target": "_blank"
+            }
+          ]
+        }
+      ]
+    },
+    "Newsletter": {
+      "title": "Subscribe to our newsletter",
+      "description": "Get the latest updates from BlackScreen",
+      "defaultErrorMessage": "Please enter a valid email address",
+      "successMessage": "Subscription successful",
+      "errorMessage": "Subscription failed",
+      "errorMessage2": "Subscription failed. Please try again later.",
+      "subscribe": "Subscribe",
+      "subscribing": "Subscribing...",
+      "subscribed": "Subscription successful! Thank you for your attention."
+    }
+  }
+} 

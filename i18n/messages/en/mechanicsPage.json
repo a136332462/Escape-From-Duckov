@@ -1,0 +1,160 @@
+{
+  "mechanicsPage": {
+    "title": "Mechanics",
+    "subtitle": "Query detailed guides for various bosses and leaders, learn about their spawn locations, weapons and skills, attack patterns, weak points, drop items and combat strategies, helping you develop tactics and successfully defeat powerful enemies.",
+    "viewStats": "Explore Now",
+    "stats": {
+      "total_mechanics": "Total Mechanics",
+      "with_sections": "With Details"
+    },
+    "filters": {
+      "title": "Filters",
+      "search_placeholder": "Search mechanics...",
+      "clear": "Clear Filters",
+      "no_results": "No mechanics found matching your criteria."
+    },
+    "all_mechanics": {
+      "title": "All Mechanics",
+      "view_details": "View details"
+    },
+    "detail": {
+      "zone": "Zone",
+      "information": "Information",
+      "previous_mechanic": "Previous Mechanic",
+      "next_mechanic": "Next Mechanic",
+      "no_previous_mechanic": "No Previous Mechanic",
+      "no_next_mechanic": "No Next Mechanic",
+      "back_to_mechanics": "Back to Mechanics"
+    },
+    "zone_names": {
+      "零号区": "Zone Zero",
+      "仓库区": "Warehouse District",
+      "农场镇": "Farmstead",
+      "J-Lab实验室": "J-Lab Laboratory",
+      "风暴区": "Storm Zone",
+      "Demo终极挑战": "Demo Ultimate Challenge"
+    },
+    "mechanic_names": {
+      "矮鸭": "Short Duck",
+      "光之男": "Man of Light",
+      "劳登": "Lauden",
+      "急速团长": "Rapid Commander",
+      "暴走街机": "Rampage Arcade",
+      "校霸": "School Bully",
+      "BA队长": "BA Captain",
+      "炸弹狂人": "Bomb Maniac",
+      "三枪哥": "Three-Gun Brother",
+      "喷子": "Sprayer",
+      "矿长": "Mine Chief",
+      "高级工程师": "Senior Engineer",
+      "蝙蝠队长": "Bat Captain",
+      "迷雾尔": "Miser",
+      "维达": "Veda",
+      "？？？（头目）": "??? (Boss)",
+      "路障": "Roadblock",
+      "咕噜咕噜": "Gulu Gulu",
+      "啪啦啪啦": "Pala Pala",
+      "比利比利": "Bili Bili",
+      "嗷啦嗷啦": "Aola Aola",
+      "口口口口": "Four Squares",
+      "大兴兴": "Da Xing Xing"
+    },
+    "section_titles": {
+      "基本信息": "Basic Information"
+    },
+    "section_items": {
+      "零号区的新手boss，刷新位置有且只有在公路营地。": "Zone Zero's beginner boss, spawns only at the highway camp.",
+      "矮鸭有三个雇佣兵小弟，小弟的枪一般为MP-155，Vector，MP7，MF，UP-45": "Short Duck has three mercenary followers, their guns are usually MP-155, Vector, MP7, MF, UP-45",
+      "矮鸭使用枪械为AK-47，其有一次翻滚次数，在受到攻击时会翻滚一次，在脱战一定时间后重新获得翻滚次数": "Short Duck uses AK-47, has one dodge roll, will roll once when attacked, and regains dodge roll after being out of combat for a certain time",
+      "击败技巧：利用矮鸭在巡逻的间隙优先杀死其小弟雇佣兵，之后将矮鸭拉扯到营地正门利用掩体杀死。": "Defeat strategy: Use Short Duck's patrol gaps to prioritize killing his mercenary followers, then pull Short Duck to the camp's main gate and kill him using cover.",
+      "注：尽量减少同时被多个小弟集火，一定要拉扯": "Note: Try to avoid being fired upon by multiple followers simultaneously, always use kiting tactics",
+      "刷新位置：": "Spawn Location:",
+      "武器与技能：": "Weapons and Skills:",
+      "小弟：会分散包围，需优先清理以避免被集火": "Followers: Will spread and encircle, prioritize clearing them to avoid being focused",
+      "弱点与掉落：": "Weaknesses and Drops:",
+      "击杀攻略：": "Defeat Strategy:",
+      "怪物类型：机械类": "Monster Type: Mechanical",
+      "刷新地点：工地宿舍前面的游戏厅": "Spawn Location: Arcade in front of the construction site dormitory",
+      "推荐枪械：电属性武器如带电MP7，方块枪（电），比利枪攻击使其受到1DOT5倍的伤害": "Recommended Weapons: Electric attribute weapons such as electrified MP7, Cube Gun (Electric), Bili Gun attacks deal 1.5x damage",
+      "物品掉落：大概率掉落黑白显示器，极低概率掉落和平星": "Item Drops: High chance to drop black and white monitor, very low chance to drop Peace Star",
+      "注：击败暴走街机后可以去游戏厅里面溜一圈看看有没有刷新游戏卡带，游戏主机，控制器等组装游戏机的物资。": "Note: After defeating Rampage Arcade, you can go inside the arcade to check if game cartridges, game consoles, controllers and other materials for assembling game machines have spawned.",
+      "出没区域：固定刷新于 学校区域，具体点位为学校旁空地或最大的教室内 。": "Location: Fixed spawn in school area, specific locations are the open space beside the school or the largest classroom.",
+      "攻击模式：纯近战攻击，前摇短伤害高且移动速度快。攻击前会有红光预警，需及时翻滚躲避。": "Attack Pattern: Pure melee attacks, short wind-up, high damage and fast movement speed. Red light warning before attacks, need to dodge roll in time.",
+      "特殊机制：常驻热血效果，战斗中跟随有 2-3名校友（携带棒球棍），需优先清理以避免被包围。": "Special Mechanic: Permanent Berserker effect, 2-3 alumni (carrying baseball bats) follow during combat, need to clear them first to avoid being surrounded.",
+      "弱点部位：头部为绝对弱点，无护甲保护，爆头可对其造成大量伤害。": "Weak Point: Head is an absolute weak point, no armor protection, headshots deal massive damage.",
+      "必掉奖励：带钉棒球棍（近战爆发神器，命中必定造成一层流血效果）。": "Guaranteed Drop: Spiked Baseball Bat (melee burst weapon, hits always cause one stack of bleeding effect).",
+      "击杀攻略：校霸不会开关校长室的门，可以先拉仇恨，进校长室关门后卡墙刀死。": "Defeat Strategy: School Bully cannot open or close the principal's office door, you can pull aggro first, enter the principal's office, close the door, then kill him by wall glitching with melee.",
+      "出没地点：农场镇市政厅附近": "Location: Near Farmstead Town Hall",
+      "boss信息：BA队长配备有AK-103，中近距离爆发很高。BA队长还会不定时向攻击目标丢出手榴弹。": "Boss Info: BA Captain is equipped with AK-103, very high burst damage at medium-close range. BA Captain will also throw grenades at attack targets at irregular intervals.",
+      "攻略方法：": "Strategy Method:",
+      "掉落物品：必定掉落AK-103和不同耐久损耗的四级护甲。（无特别掉落）": "Item Drops: Guaranteed drop of AK-103 and Level 4 armor with varying durability loss. (No special drops)",
+      "1DOT刷新位置：农场镇，临时工地或南部仓库": "1. Spawn Location: Farmstead, temporary construction site or southern warehouse",
+      "2DOTboss及小弟人数：1": "2. Boss and follower count: 1",
+      "3DOTboss武器：UP-45，燃烧弹，毒雾弹，手雷，闪光手雷，电击手雷": "3. Boss Weapons: UP-45, Incendiary Grenade, Poison Gas Grenade, Grenade, Flash Grenade, Electric Shock Grenade",
+      "4DOTboss机制：在手雷攻击范围内会随机扔出燃烧弹，毒雾弹，手雷，闪光手雷，电击手雷在投掷范围外或者连续投掷后会使用UP-45射击": "4. Boss Mechanic: Within grenade attack range, will randomly throw Incendiary Grenade, Poison Gas Grenade, Grenade, Flash Grenade, Electric Shock Grenade. Outside throwing range or after continuous throws, will use UP-45 to shoot.",
+      "5DOT击杀技巧：近距离射击，注意翻滚躲避爆炸范围，不要在火和毒中停留。注：boss同样会受到投掷物的影响和伤害": "5. Defeat Tips: Close-range shooting, pay attention to dodge rolling to avoid explosion range, don't stay in fire and poison. Note: Boss is also affected by and takes damage from thrown items",
+      "数据待补充": "Data to be added",
+      "刷新地点：加油站站内": "Spawn Location: Inside the gas station",
+      "装备分析：": "Equipment Analysis:",
+      "推荐枪械：": "Recommended Weapons:",
+      "物品掉落：": "Item Drops:",
+      "注：": "Note:",
+      "BOSS名称：咕噜咕噜": "BOSS Name: Gulu Gulu",
+      "位置：风暴区最右侧岛屿（传送气泡0左下方）地下区域": "Location: Underground area of the rightmost island in Storm Zone (below and to the left of Teleport Bubble 0)",
+      "掉落：咕噜枪，咕噜头盔，咕噜防弹衣，咕噜背包，浓缩浆质，30发强化小型能量弹，蓝图：AR-特种穿甲弹（概率掉落）": "Drops: Gulu Gun, Gulu Helmet, Gulu Body Armor, Gulu Backpack, Concentrated Sludge, 30 Enhanced Small Energy Rounds, Blueprint: AR-Special Armor-Piercing Ammo (chance drop)",
+      "机制：子弹附带毒属性伤害，命中后有高概率对玩家施加中毒Buff使玩家持续损失生命值，武器的攻击方式为三连发，技能是朝前方扔出3枚毒气手雷释放一团持续13秒的毒气，玩家若处于毒气中会飞速叠加中毒Buff": "Mechanic: Bullets deal poison attribute damage, high chance to apply Poison Buff to players upon hit causing continuous health loss, weapon fires in three-round bursts, skill throws 3 poison gas grenades forward releasing a poison cloud that lasts 13 seconds, players in the poison cloud will rapidly stack Poison Buff",
+      "攻略": "Strategy",
+      "BOSS名称：啪啦啪啦": "BOSS Name: Pala Pala",
+      "位置：风暴区下方岛屿（传送气泡-1下方）地下区域": "Location: Underground area of the island below Storm Zone (below Teleport Bubble -1)",
+      "掉落：啪啦枪，啪啦头盔，啪啦防弹衣，啪啦背包，30发大型能量弹，蓝图：特种穿甲狙击弹（概率掉落）": "Drops: Pala Gun, Pala Helmet, Pala Body Armor, Pala Backpack, 30 Large Energy Rounds, Blueprint: Special Armor-Piercing Sniper Ammo (chance drop)",
+      "机制：子弹附带火属性伤害，命中后有概率对玩家施加点燃Buff使玩家持续损失生命值，技能是朝前方扔出3枚燃烧弹": "Mechanic: Bullets deal fire attribute damage, chance to apply Ignite Buff to players upon hit causing continuous health loss, skill throws 3 incendiary grenades forward",
+      "BOSS名称：比利比利": "BOSS Name: Bili Bili",
+      "位置：风暴区左上方地下区域": "Location: Upper left underground area of Storm Zone",
+      "掉落：比利头盔，比利防弹衣，比利背包，比利枪，30发大型能量弹，蓝图：特种霰弹（概率掉落）": "Drops: Bili Helmet, Bili Body Armor, Bili Backpack, Bili Gun, 30 Large Energy Rounds, Blueprint: Special Shotgun Shells (chance drop)",
+      "机制：子弹附带电属性伤害，命中后有几率对玩家施加触电buff使玩家因麻痹而短暂减速，武器的攻击方式为霰弹枪，技能是朝前方扔出3枚电击手雷，手雷命中玩家必定施加触电效果": "Mechanic: Bullets deal electric attribute damage, chance to apply Electrocution buff to players upon hit causing brief slowdown due to paralysis, weapon fires as a shotgun, skill throws 3 electric shock grenades forward, grenades hitting players will definitely apply electrocution effect",
+      "步骤一：按推荐顺序击败风暴区四骑士：咕噜咕噜（毒）→ 啪啦啪啦（火）→ 比利比利（电）→ 噗咙噗咙": "Step One: Defeat the Four Knights of Storm Zone in recommended order: Gulu Gulu (Poison) → Pala Pala (Fire) → Bili Bili (Electric) → Pulong Pulong",
+      "步骤二：收集四骑士的头盔，前往风暴区最上方的祭坛，将四骑士的头盔放置在指定光点处，即可获得风暴枪的图纸": "Step Two: Collect the four knights' helmets, go to the altar at the top of Storm Zone, place the four knights' helmets at the designated light points to obtain the Storm Gun blueprint",
+      "防护：穿戴你能获得的最高等级护甲，这是你最后一次的猛攻机会了！": "Protection: Wear the highest level armor you can obtain, this is your last chance for a full assault!",
+      "弹药：准备充足的高级穿甲弹，把你的特级穿甲弹拿出来！": "Ammunition: Prepare plenty of advanced armor-piercing rounds, bring out your special armor-piercing rounds!",
+      "药剂：这是最终决战，所有药剂都不必保留。进门前建议依次使用：黄针、持久针、硬化针、空间抗性针、恢复针、热血针剂，最后记得补水（让我想起了一位幸运玩家的故事）。这能极大提升你的生存和输出能力": "Potions: This is the final battle, no need to save any potions. Before entering, it's recommended to use in order: Yellow Needle, Endurance Needle, Hardening Needle, Spatial Resistance Needle, Recovery Needle, Berserker Potion, and finally remember to hydrate (reminds me of a lucky player's story). This will greatly improve your survival and damage output",
+      "速战速决：BOSS拥有高额回血能力，战斗时间越长对你越不利。开局利用药剂提供的增益效果，追求极限输出，尽量瞄准头部攻击": "Quick Battle: BOSS has high health regeneration, the longer the battle lasts the worse it is for you. At the start, use the buffs provided by potions to pursue maximum damage output, try to aim for headshots",
+      "处理投掷物：这是BOSS最危险的技能，会向前方投掷五颗伤害极高的空间手雷，或是180°扔出环绕自己身体的7颗雷": "Handling Thrown Items: This is the BOSS's most dangerous skill, will throw five extremely high-damage spatial grenades forward, or throw 7 grenades in a 180° arc around its body",
+      "技巧：当BOSS准备投掷时，立即利用场地中央的四根柱子或两侧的长廊作为掩体，进行迂回躲避": "Tip: When BOSS prepares to throw, immediately use the four pillars in the center of the arena or the corridors on both sides as cover to evade",
+      "切记：不要贪刀！不要贪刀！不要贪刀！躲避手雷的优先级最高！": "Remember: Don't be greedy with attacks! Don't be greedy! Don't be greedy! Avoiding grenades has the highest priority!",
+      "保持距离与仇恨：虽然要近身输出，但也要注意保持灵活移动。绕着场地中央的柱子或利用长廊与BOSS周旋是不错的策略。特别注意，绝不能让BOSS脱离战斗丢失仇恨，否则它会回到起点并快速回满生命值，导致前功尽弃": "Maintain Distance and Aggro: Although you need to output damage at close range, also pay attention to maintaining flexible movement. Circling around the pillars in the center of the arena or using the corridors to fight the BOSS is a good strategy. Especially note, you must never let the BOSS lose aggro and leave combat, otherwise it will return to the starting point and quickly restore all health, causing all previous effort to be wasted",
+      "小怪：小小兴，武器为劣质弓，会造成流血，但攻击频率低，对你的威胁不大": "Minions: Xiao Xing Xing, weapon is inferior bow, causes bleeding, but low attack frequency, not much threat to you",
+      "小小兴掉落物：劣质弓，二级防弹衣，低级穿甲箭": "Xiao Xing Xing Drops: Inferior Bow, Level 2 Body Armor, Low-level Armor-Piercing Arrows",
+      "boss：大兴兴，武器为连珠弓，容易造成流血，可以在附近的障碍物和boss绕着打，总体难度不高": "Boss: Da Xing Xing, weapon is rapid-fire bow, easily causes bleeding, can circle around nearby obstacles and the boss to fight, overall difficulty is not high",
+      "大兴兴掉落物：连珠弓，五级防弹衣，麻布头套，耳机，低级穿甲箭，中级穿甲箭，赤核碎片，中级武器零件，高级武器零件": "Da Xing Xing Drops: Rapid-fire Bow, Level 5 Body Armor, Hemp Hood, Headphones, Low-level Armor-Piercing Arrows, Mid-level Armor-Piercing Arrows, Red Core Fragments, Mid-level Weapon Parts, Advanced Weapon Parts",
+      "注：虽然连珠弓挺值钱，打完卖了是稳赚不赔的，但是建议保留一把用于技能升级": "Note: Although the rapid-fire bow is quite valuable and selling it after the fight is guaranteed profit, it's recommended to keep one for skill upgrades",
+      "\"头部是弱点\"": "\"Head is the weak point\""
+    },
+    "FAQ": {
+      "title": "Frequently Asked Questions",
+      "description": "Common questions about Escape From Duckov mechanics",
+      "items": [
+        {
+          "question": "What are Mechanics in Escape From Duckov?",
+          "answer": "Mechanics are bosses and powerful enemies that players encounter throughout the game. Each mechanic has unique spawn locations, weapons, skills, attack patterns, weak points, and drop items. Understanding mechanics is crucial for successful combat and progression."
+        },
+        {
+          "question": "How do I defeat difficult Mechanics?",
+          "answer": "Study each mechanic's attack patterns, weak points, and recommended weapons. Use cover effectively, manage your resources, and prepare appropriate armor and weapons. Many mechanics have specific strategies that exploit their weaknesses, which are detailed in the Mechanics database."
+        },
+        {
+          "question": "What items do Mechanics drop?",
+          "answer": "Mechanics drop valuable items including weapons, armor, ammo, blueprints, and special equipment. Drop rates and guaranteed drops vary by mechanic. Some mechanics have rare drops that are highly sought after for their unique properties and effectiveness."
+        },
+        {
+          "question": "Where do Mechanics spawn?",
+          "answer": "Each mechanic has specific spawn locations in different zones like Zone Zero, Warehouse District, Farmstead, J-Lab Laboratory, and Storm Zone. Spawn locations are fixed for some mechanics, while others may appear in multiple locations within their designated zones."
+        },
+        {
+          "question": "What are the different mechanic types?",
+          "answer": "Mechanics include various boss types with different combat styles: melee-focused enemies, ranged attackers, explosive specialists, and elemental damage dealers. Each type requires different tactics, equipment, and approach strategies to defeat effectively."
+        }
+      ]
+    }
+  }
+}
+
