@@ -1,9 +1,5 @@
 {
   "title": "Escape From Duckov Articles",
-  "emptyState": {
-    "title": "No blog posts",
-    "description": "We are creating exciting content, please stay tuned!"
-  },
   "FAQ": {
     "title": "Frequently Asked Questions",
     "description": "Common questions about Escape From Duckov gameplay, strategies, tips, and frequently asked questions",
@@ -35,5 +31,3 @@
     ]
   }
 }
-
-

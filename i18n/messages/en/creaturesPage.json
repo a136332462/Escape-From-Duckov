@@ -1,134 +1,28 @@
 {
-  "creaturesPage": {
-    "title": "Creatures",
-    "subtitle": "Query NPC information in the game, learn about their locations, business hours, factions, unlock conditions, view items they sell and quests they offer, helping you better interact with the game and acquire resources.",
-    "viewStats": "Explore Now",
-    "stats": {
-      "total_creatures": "Total Creatures",
-      "with_sources": "With Details",
-      "factions": "Factions"
-    },
-    "filters": {
-      "title": "Filters",
-      "search_placeholder": "Search creatures...",
-      "clear": "Clear Filters",
-      "no_results": "No creatures found matching your criteria.",
-      "faction": "Faction",
-      "all_factions": "All Factions"
-    },
-    "all_creatures": {
-      "title": "All Creatures",
-      "view_details": "View details",
-      "items_count": "{count} creatures"
-    },
-    "detail": {
-      "faction": "Faction",
-      "basic_info": "Basic Information",
-      "additional_info": "Additional Information",
-      "previous_creature": "Previous Creature",
-      "next_creature": "Next Creature",
-      "no_previous_creature": "No Previous Creature",
-      "no_next_creature": "No Next Creature",
-      "back_to_creatures": "Back to Creatures"
-    },
-    "factions": {
-      "中立": "Neutral",
-      "友好": "Friendly"
-    },
-    "creature_names": {
-      "地摊人": "Stall Vendor",
-      "神秘商人（零号区）": "Mysterious Merchant (Zone Zero)",
-      "神秘商人（农场镇）": "Mysterious Merchant (Farmstead)",
-      "杰夫": "Jeff",
-      "泥巴": "Mud",
-      "佛哥": "Fo Ge",
-      "老吴": "Old Wu",
-      "小明": "Xiao Ming",
-      "橘子": "Orange"
-    },
-    "section_titles": {
-      "基本信息": "Basic Information"
-    },
-    "section_fields": {
-      "位置": "Location",
-      "营业时间": "Business Hours",
-      "阵营": "Faction",
-      "解锁条件": "Unlock Condition"
-    },
-    "section_field_values": {
-      "仓库区-地窖": "Warehouse District - Cellar",
-      "零号区": "Zone Zero",
-      "农场镇-传送气泡1附近": "Farmstead - Near Teleport Bubble 1",
-      "地堡": "Bunker",
-      "地堡 零号区(完成任务健身教练之前)": "Bunker Zone Zero (Before completing Fitness Coach quest)",
-      "全天": "24/7",
-      "中立": "Neutral",
-      "友好": "Friendly",
-      "无": "None",
-      "在地堡建造防具店解锁": "Unlock by building Armor Shop in Bunker"
-    },
-    "source_titles": {
-      "出售物品": "Items for Sale",
-      "任务相关": "Quest Related",
-      "花絮": "Trivia"
-    },
-    "source_fields": {
-      "小明的NPC建筑有两个交互功能：对话和打游戏。因为游戏底层设计的缘故，一个东西没法在两个位置上交互，于是只能将小明跟他的桌子分开，独立做成实体，而不是跟老吴、泥巴和橘子那样作为建筑物的一部分。这导致小明能朝向玩家旋转、受到伤害，且在移动建筑物后小明会留在原地。与之相同的还有厨师佛哥。": "Xiao Ming's NPC building has two interaction functions: dialogue and gaming. Due to the game's underlying design, one object cannot interact in two positions, so Xiao Ming had to be separated from his table and made into an independent entity, rather than being part of the building like Old Wu, Mud, and Orange. This causes Xiao Ming to be able to rotate toward the player, take damage, and remain in place after the building is moved. The same applies to Chef Fo Ge."
-    },
-    "table_columns": {
-      "物品": "Item",
-      "前置条件": "Prerequisite",
-      "价格": "Price",
-      "任务名称": "Quest Name",
-      "前置任务": "Prerequisite Quest",
-      "所需物品": "Required Items",
-      "任务目标": "Quest Objective"
-    },
-    "table_cells": {
-      "无": "None",
-      "洁厕灵": "Toilet Cleaner",
-      "输液药品": "Infusion Medicine",
-      "笔记": "Note",
-      "轮胎": "Tire",
-      "望远镜": "Telescope",
-      "408 金币": "408 Gold",
-      "576 金币": "576 Gold",
-      "1902 金币": "1902 Gold",
-      "1210 金币": "1210 Gold",
-      "1722 金币": "1722 Gold",
-      "鱼饵": "Bait",
-      "565金币": "565 Gold",
-      "鱼王之路-3": "Path of the Fish King - 3",
-      "爱好钓鱼": "Love Fishing",
-      "爱好钓鱼(样例: 基础建设)": "Love Fishing (Example: Basic Construction)",
-      "到达任务指定地点": "Reach the quest specified location"
-    },
-    "FAQ": {
-      "title": "Frequently Asked Questions",
-      "description": "Common questions about Escape From Duckov creatures",
-      "items": [
-        {
-          "question": "What are Creatures in Escape From Duckov?",
-          "answer": "Creatures are NPCs in the game world that players can interact with. They include merchants, quest givers, and service providers. Each creature has a location, business hours, faction affiliation, and may sell items or offer quests that help players progress."
-        },
-        {
-          "question": "How do I unlock new Creatures?",
-          "answer": "Some creatures require specific unlock conditions to become available, such as completing quests, building structures in your bunker, or reaching certain game milestones. Check each creature's unlock condition in the database to see what's required."
-        },
-        {
-          "question": "What items do Creatures sell?",
-          "answer": "Different creatures sell various items including weapons, armor, consumables, and special equipment. Each creature's inventory is listed in the database with prices and any purchase prerequisites. Some items are only available from specific creatures after completing certain quests."
-        },
-        {
-          "question": "What quests do Creatures offer?",
-          "answer": "Creatures provide quests that reward players with experience, items, currency, and unlock new content. Quest information includes objectives, required items, prerequisites, and rewards. Completing quests is essential for progression and accessing new areas and items."
-        },
-        {
-          "question": "What are creature factions and how do they work?",
-          "answer": "Creatures belong to different factions like Neutral or Friendly, which determines their relationship with players. Faction alignment affects available interactions, quests, and item availability. Understanding faction relationships helps you plan your approach to different areas and characters."
-        }
-      ]
-    }
+  "FAQ": {
+    "title": "Frequently Asked Questions",
+    "description": "Common questions about Escape From Duckov creatures",
+    "items": [
+      {
+        "question": "What are Creatures in Escape From Duckov?",
+        "answer": "Creatures are NPCs in the game world that players can interact with. They include merchants, quest givers, and service providers. Each creature has a location, business hours, faction affiliation, and may sell items or offer quests that help players progress."
+      },
+      {
+        "question": "How do I unlock new Creatures?",
+        "answer": "Some creatures require specific unlock conditions to become available, such as completing quests, building structures in your bunker, or reaching certain game milestones. Check each creature's unlock condition in the database to see what's required."
+      },
+      {
+        "question": "What items do Creatures sell?",
+        "answer": "Different creatures sell various items including weapons, armor, consumables, and special equipment. Each creature's inventory is listed in the database with prices and any purchase prerequisites. Some items are only available from specific creatures after completing certain quests."
+      },
+      {
+        "question": "What quests do Creatures offer?",
+        "answer": "Creatures provide quests that reward players with experience, items, currency, and unlock new content. Quest information includes objectives, required items, prerequisites, and rewards. Completing quests is essential for progression and accessing new areas and items."
+      },
+      {
+        "question": "What are creature factions and how do they work?",
+        "answer": "Creatures belong to different factions like Neutral or Friendly, which determines their relationship with players. Faction alignment affects available interactions, quests, and item availability. Understanding faction relationships helps you plan your approach to different areas and characters."
+      }
+    ]
   }
 }
-

@@ -5,30 +5,10 @@
       "description": "Join the Escape From Duckov community! Discover detailed guides, mission maps, and weapon tips. Share strategies, uncover secrets, and survive your escape.",
       "keywords": "Escape From Duckov, PVE game, top-down shooter, looter-shooter, survival RPG, duck game, indie game, tactical shooter, extraction shooter, base building game, survival game, action RPG, roguelike shooter, duck survival, Duckov game, tactical combat, resource scavenging, hideout building, gear upgrade, indie survival game, game guides, mission maps, weapon tips, game strategies, game secrets, escape survival, community, game tips"
     },
-    "PrivacyPolicy": {
-      "title": "Privacy Policy - Escape From Duckov",
-      "description": "Escape From Duckov values your privacy. Learn how we handle your data, protect your information, and ensure a safe gaming experience. We are committed to transparency and compliance with GDPR and CCPA.",
-      "keywords": "privacy policy, GDPR, CCPA, user data, data protection, online privacy, data transparency, Escape From Duckov, game privacy, user privacy, secure gaming"
-    },
-    "TermsOfService": {
-      "title": "Terms of Service - Escape From Duckov",
-      "description": "Review our terms of service to understand your rights, content guidelines, and how Escape From Duckov ensures fair, safe, and legal use of our game and website.",
-      "keywords": "terms of service, user agreement, platform rules, legal terms, fair use, content guidelines, game terms, Escape From Duckov, user rights, game rules"
-    },
     "Articles": {
       "title": "Escape From Duckov Guides: Game Tips, Strategies & Walkthroughs",
       "description": "Get practical guides, tips, and strategies for Escape From Duckov. Learn game mechanics, combat tactics, resource management, and survival tips to master the world of Duckov. Discover mission maps, weapon guides, and share strategies with the community.",
       "keywords": "Escape From Duckov guide, game tips, walkthrough, game strategies, combat guide, survival tips, resource management, game tutorial, Duckov guide, game help, mission maps, weapon guides, game tactics, escape strategies, Duckov tips"
-    },
-    "BlogPost": {
-      "title": "{title} | Escape From Duckov Guides & Tips",
-      "description": "Explore the complete guide to {title} with actionable steps and practical insights for Escape From Duckov. Master game mechanics and improve your survival skills. Share strategies and uncover secrets.",
-      "keywords": "Escape From Duckov tutorial, {slug}, game guide, game tips, strategies, how-to article, Duckov guide, game walkthrough, mission guide, weapon guide, survival guide"
-    },
-    "NotFound": {
-      "title": "404 - Page Not Found | Escape From Duckov",
-      "description": "The page you're looking for doesn't exist or has been moved. Return to Escape From Duckov homepage to explore game information, guides, and resources.",
-      "keywords": "404 error, page not found, Escape From Duckov, missing page, game website"
     },
     "Achievements": {
       "title": "Achievement Guide - Escape From Duckov",
@@ -64,46 +44,6 @@
       "title": "Mechanics Guide - Escape From Duckov",
       "description": "Query boss guides including spawn locations, weapons, skills, attack patterns, weak points, drop items and combat strategies. Master tactics to defeat powerful enemies.",
       "keywords": "mechanics, bosses, Escape From Duckov, boss guide, boss strategies, spawn locations, boss weapons, boss skills, attack patterns, weak points, drop items, combat strategies, boss tactics, boss fight, leader guide, mechanics database"
-    },
-    "ItemDetail": {
-      "title": "{name} | Escape From Duckov Item Guide & Stats",
-      "descriptionPrefix": "Discover {name} in Escape From Duckov",
-      "descriptionSuffix": "stats, sources, acquisition methods and usage tips. Enhance your gameplay and survival strategies.",
-      "keywords": "{name}, Escape From Duckov, item guide, item stats, item attributes, item sources, acquisition methods, usage tips, game item, item details, Escape From Duckov items, item database"
-    },
-    "OperatorDetail": {
-      "title": "{name} | Escape From Duckov Operator Guide & Abilities",
-      "descriptionPrefix": "Explore {name} operator in Escape From Duckov",
-      "descriptionSuffix": "abilities, effects, health, armor, movement speed and damage multipliers. Find the perfect operator for your playstyle.",
-      "keywords": "{name}, Escape From Duckov, operator guide, operator abilities, operator effects, operator characteristics, health, armor, movement speed, damage multipliers, attribute bonuses, game operator, operator details, Escape From Duckov operators, operator database, playstyle"
-    },
-    "CreatureDetail": {
-      "title": "{name} | Escape From Duckov Creature Guide & Information",
-      "descriptionPrefix": "Discover {name} NPC in Escape From Duckov",
-      "descriptionSuffix": "location, business hours, faction, unlock conditions, items for sale and quests. Learn to interact and acquire resources.",
-      "keywords": "{name}, Escape From Duckov, NPC guide, NPC information, NPC location, business hours, faction, unlock conditions, NPC items, NPC quests, game NPC, NPC details, Escape From Duckov NPCs, creature database, resource acquisition"
-    },
-    "MechanicDetail": {
-      "title": "{name} | Escape From Duckov Boss Guide & Strategy",
-      "descriptionPrefix": "Discover {name} boss guide in Escape From Duckov",
-      "descriptionSuffix": "spawn location, weapons, skills, attack patterns, weak points, drop items and combat tactics. Master tactics to defeat this powerful enemy.",
-      "keywords": "{name}, Escape From Duckov, boss guide, boss strategy, spawn location, boss weapons, boss skills, attack patterns, weak points, drop items, combat tactics, boss fight, leader guide, mechanics details, Escape From Duckov bosses, mechanics database"
-    },
-    "AchievementDetail": {
-      "title": "{name} Achievement | Escape From Duckov Guide & Tips",
-      "descriptionPrefix": "Unlock {name} achievement in Escape From Duckov",
-      "descriptionSuffix": "complete guide, unlock conditions, and XP rewards. Track your progress and master all achievements.",
-      "keywords": "{name}, Escape From Duckov, achievement guide, unlock achievement, XP points, game achievement, achievement details, Escape From Duckov achievements, achievement database"
-    },
-    "RedirectError": {
-      "title": "Redirect Error - Escape From Duckov",
-      "description": "An error occurred during redirect. Please try again or return to the homepage.",
-      "keywords": "redirect error, navigation error, page redirect, Escape From Duckov"
-    },
-    "Forbidden": {
-      "title": "403 - Access Forbidden | Escape From Duckov",
-      "description": "You don't have permission to access this page. Please check your account permissions or contact support.",
-      "keywords": "403 error, access forbidden, permission denied, Escape From Duckov, unauthorized access"
     }
   }
 }

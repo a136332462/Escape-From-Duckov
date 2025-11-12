@@ -1,7 +1,0 @@
-{
-  "LanguageDetection": {
-    "title": "言語の提案",
-    "description": "ブラウザの言語と現在のサイト言語が異なることを検知しました。いつでも言語を切り替えられます 👉",
-    "countdown": "{countdown}秒後に閉じます"
-  }
-} 

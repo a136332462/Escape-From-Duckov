@@ -1,99 +1,28 @@
 {
-  "operatorsPage": {
-    "title": "Operators",
-    "subtitle": "Query all character information, learn about each character's traits, effects and abilities. Includes health, armor, movement speed, damage multipliers and other attribute bonuses to help you choose the character that best suits your playstyle.",
-    "viewStats": "Explore Now",
-    "stats": {
-      "total_operators": "Total Operators",
-      "with_sources": "With Effects"
-    },
-    "filters": {
-      "title": "Filters",
-      "search_placeholder": "Search operators...",
-      "clear": "Clear Filters",
-      "no_results": "No operators found matching your criteria."
-    },
-    "all_operators": {
-      "title": "All Operators",
-      "view_details": "View details",
-      "effects": "Effects",
-      "items": "items",
-      "no_description": "No description available"
-    },
-    "detail": {
-      "description": "Description",
-      "no_description": "No description available.",
-      "effects": "Effects",
-      "previous_operator": "Previous Operator",
-      "next_operator": "Next Operator",
-      "no_previous_operator": "No Previous Operator",
-      "no_next_operator": "No Next Operator",
-      "back_to_operators": "Back to Operators"
-    },
-    "operator_names": {
-      "打工鸭": "Worker Duck",
-      "生存者": "Survivor",
-      "搬运者": "Porter",
-      "狂战士": "Berserker",
-      "枪手": "Marksman"
-    },
-    "operator_descriptions": {
-      "打工鸭": "No special characteristics, very balanced.",
-      "生存者": "Physically strong and tough, but legs and brain are not very useful.",
-      "搬运者": "Looks weak, but carries things without any problem.",
-      "狂战士": "Prefers close combat, not very sensitive to firearms.",
-      "枪手": "Loves shooting, has advantages in long-range combat."
-    },
-    "source_titles": {
-      "效果": "Effects"
-    },
-    "source_fields": {
-      "无额外增益或减益": "No additional buffs or debuffs",
-      "最大生命值 +5": "Max HP +5",
-      "身体护甲 +1": "Body Armor +1",
-      "头部护甲 +1": "Head Armor +1",
-      "行走速度 -0DOT5": "Walking Speed -0.5",
-      "奔跑速度 -0DOT5": "Running Speed -0.5",
-      "最大生命值 -15%": "Max HP -15%",
-      "最大负重 +10": "Max Weight +10",
-      "背包空间 +5": "Backpack Space +5",
-      "奔跑声音距离 -20%": "Running Sound Distance -20%",
-      "最大生命值 +7": "Max HP +7",
-      "移动能力 +10%": "Mobility +10%",
-      "近战伤害倍率 +25%": "Melee Damage Multiplier +25%",
-      "枪械伤害倍率 -25%": "Firearm Damage Multiplier -25%",
-      "奔跑声音距离 +25%": "Running Sound Distance +25%",
-      "最大生命值 -17DOT5%": "Max HP -17.5%",
-      "枪械伤害倍率 +15%": "Firearm Damage Multiplier +15%",
-      "枪械射程系数 +15%": "Firearm Range Coefficient +15%",
-      "后座力控制 +0DOT1": "Recoil Control +0.1"
-    },
-    "FAQ": {
-      "title": "Frequently Asked Questions",
-      "description": "Common questions about Escape From Duckov Operators",
-      "items": [
-        {
-          "question": "What are Operators in Escape From Duckov?",
-          "answer": "Operators are playable characters, each with unique traits, abilities, and stat modifiers. They include Worker Duck, Survivor, Porter, Berserker, and Marksman. Each operator has different strengths and weaknesses that suit different playstyles."
-        },
-        {
-          "question": "How do I choose the right Operator?",
-          "answer": "Consider your preferred playstyle when selecting an operator. Berserker excels in close combat with melee bonuses, Marksman is ideal for long-range combat with firearm bonuses, Porter offers increased carrying capacity, and Survivor provides defensive advantages. Worker Duck is balanced for beginners."
-        },
-        {
-          "question": "What stat differences exist between Operators?",
-          "answer": "Operators have varying health, armor, movement speed, damage multipliers, and special attributes. Some operators trade mobility for defense, others sacrifice health for damage output, and some provide utility bonuses like increased backpack space or reduced sound distance."
-        },
-        {
-          "question": "Can I unlock new Operators during gameplay?",
-          "answer": "Operators are unlocked by completing specific achievements and challenges in the game. Each operator becomes available after meeting their unlock conditions, which may involve reaching certain locations, completing quests, or achieving specific milestones."
-        },
-        {
-          "question": "How do Operator abilities affect gameplay?",
-          "answer": "Operator abilities significantly impact combat effectiveness, survival, and resource management. For example, Berserker's melee damage bonus makes close combat more viable, while Marksman's firearm bonuses improve accuracy and range. Choose operators that complement your preferred weapons and tactics."
-        }
-      ]
-    }
+  "FAQ": {
+    "title": "Frequently Asked Questions",
+    "description": "Common questions about Escape From Duckov Operators",
+    "items": [
+      {
+        "question": "What are Operators in Escape From Duckov?",
+        "answer": "Operators are playable characters, each with unique traits, abilities, and stat modifiers. They include Worker Duck, Survivor, Porter, Berserker, and Marksman. Each operator has different strengths and weaknesses that suit different playstyles."
+      },
+      {
+        "question": "How do I choose the right Operator?",
+        "answer": "Consider your preferred playstyle when selecting an operator. Berserker excels in close combat with melee bonuses, Marksman is ideal for long-range combat with firearm bonuses, Porter offers increased carrying capacity, and Survivor provides defensive advantages. Worker Duck is balanced for beginners."
+      },
+      {
+        "question": "What stat differences exist between Operators?",
+        "answer": "Operators have varying health, armor, movement speed, damage multipliers, and special attributes. Some operators trade mobility for defense, others sacrifice health for damage output, and some provide utility bonuses like increased backpack space or reduced sound distance."
+      },
+      {
+        "question": "Can I unlock new Operators during gameplay?",
+        "answer": "Operators are unlocked by completing specific achievements and challenges in the game. Each operator becomes available after meeting their unlock conditions, which may involve reaching certain locations, completing quests, or achieving specific milestones."
+      },
+      {
+        "question": "How do Operator abilities affect gameplay?",
+        "answer": "Operator abilities significantly impact combat effectiveness, survival, and resource management. For example, Berserker's melee damage bonus makes close combat more viable, while Marksman's firearm bonuses improve accuracy and range. Choose operators that complement your preferred weapons and tactics."
+      }
+    ]
   }
 }
-

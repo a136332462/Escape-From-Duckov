@@ -1,140 +1,24 @@
 {
-  "achievementsPage": {
-    "title": "Escape From Duckov Achievements",
-    "subtitle": "Complete challenges and unlock achievements to showcase your progress in Escape From Duckov",
-    "viewStats": "Explore Now",
-    "stats": {
-      "total_achievements": "Total Achievements",
-      "xp20_achievements": "20 XP Achievements",
-      "xp15_achievements": "15 XP Achievements",
-      "with_description": "With Description"
-    },
-    "filters": {
-      "title": "Filters",
-      "search_placeholder": "Search achievements...",
-      "xp": "XP Points",
-      "all_xp": "All XP",
-      "clear": "Clear Filters",
-      "no_results": "No achievements found matching your criteria."
-    },
-    "all_achievements": {
-      "title": "All Achievements",
-      "view_details": "View details",
-      "points": "Points",
-      "unlock_rate": "Unlock Rate",
-      "description": "Description",
-      "no_description": "No description available",
-      "statistics": "Statistics",
-      "details": "Details",
-      "unlock_rate_format": "{percentage}% of players unlock"
-    },
-    "detail": {
-      "previous_achievement": "Previous Achievement",
-      "next_achievement": "Next Achievement",
-      "no_previous_achievement": "No Previous Achievement",
-      "no_next_achievement": "No Next Achievement",
-      "back_to_achievements": "Back to Achievements"
-    },
-    "achievement_names": {
-      "Air Force Commander": "Air Force Commander",
-      "All-Rounder": "All-Rounder",
-      "Arms Dealer": "Arms Dealer",
-      "Berserker": "Berserker",
-      "Billy Billy": "Billy Billy",
-      "Cardio Training": "Cardio Training",
-      "District 9": "District 9",
-      "Do You Believe in Light": "Do You Believe in Light",
-      "Entry Ticket": "Entry Ticket",
-      "Escape Alive": "Escape Alive",
-      "Escape Artist": "Escape Artist",
-      "Escape From Duckov": "Escape From Duckov",
-      "Expert Courier": "Expert Courier",
-      "Farm Town": "Farm Town",
-      "Firearm Grandmaster": "Firearm Grandmaster",
-      "First Blood": "First Blood",
-      "First Class": "First Class",
-      "Fitness Coach": "Fitness Coach",
-      "Fresh Air": "Fresh Air",
-      "Golden Sniper": "Golden Sniper",
-      "Game Master": "Game Master",
-      "Grinder Sharpshooter": "Grinder Sharpshooter",
-      "Gulu Gulu": "Gulu Gulu",
-      "Insect Nemesis": "Insect Nemesis",
-      "Judgment on Lordon": "Judgment on Lordon",
-      "Kill Vida": "Kill Vida",
-      "King of Fishing": "King of Fishing",
-      "Koko Koko": "Koko Koko",
-      "Lab": "Lab",
-      "Marksman": "Marksman",
-      "Mega Warehouse": "Mega Warehouse",
-      "Middle Class": "Middle Class",
-      "Millionaire": "Millionaire",
-      "Modular": "Modular",
-      "Moving Target": "Moving Target",
-      "Newcomer": "Newcomer",
-      "Nine Dragons Coffin": "Nine Dragons Coffin",
-      "Overlord of Ground Zero": "Overlord of Ground Zero",
-      "Pala Pala": "Pala Pala",
-      "Passive Income": "Passive Income",
-      "Porter": "Porter",
-      "Pulu Pulu": "Pulu Pulu",
-      "Red cap, White Stalk": "Red cap, White Stalk",
-      "School Bully": "School Bully",
-      "Self-made Success": "Self-made Success",
-      "Speedy Group Commander": "Speedy Group Commander",
-      "Star of Peace (Fake)": "Star of Peace (Fake)",
-      "Storm Area": "Storm Area",
-      "Survivor": "Survivor",
-      "Tech Expert": "Tech Expert",
-      "Warehouse Area": "Warehouse Area",
-      "Wealth from All Sides": "Wealth from All Sides",
-      "What a Surprise": "What a Surprise",
-      "Fully Armed": "Fully Armed"
-    },
-    "achievement_descriptions": {
-      "First Blood": "Defeat the first enemy.",
-      "Escape Artist": "Reached the Bunker.",
-      "Fresh Air": "Reached Ground Zero.",
-      "Self-made Success": "Savings reached 10,000.",
-      "Warehouse Area": "Reached Warehouse Area.",
-      "Farm Town": "Reached Farm Town.",
-      "Middle Class": "Savings reached 100,000.",
-      "Berserker": "Unlocked the Berserker talent.",
-      "Porter": "Unlocked the Porter talent.",
-      "Survivor": "Unlocked the Survivor talent.",
-      "Mega Warehouse": "Unlocked VIP warehouse expansion.",
-      "Passive Income": "Now you can earn money automatically.",
-      "Marksman": "Unlocked the Marksman talent.",
-      "Lab": "Reached the Lab.",
-      "Wealth from All Sides": "Upgraded the Black Market to its highest level.",
-      "Millionaire": "Savings reached 1,000,000.",
-      "Cardio Training": "Performed aerobic training.",
-      "Firearm Grandmaster": "Unlocked Firearm Grandmaster skill.",
-      "Escape From Duckov": "Reached the end of the game.",
-      "Modular": "Unlocked Damage Module II."
-    },
-    "FAQ": {
-      "title": "Frequently Asked Questions",
-      "description": "Common questions about achievements in Escape From Duckov",
-      "items": [
-        {
-          "question": "How do I unlock achievements?",
-          "answer": "Achievements are unlocked by completing specific challenges and objectives in the game. Each achievement has its own requirements that you must meet to unlock it."
-        },
-        {
-          "question": "Do achievements give rewards?",
-          "answer": "Yes, each achievement provides XP points (either 15 or 20 XP) that contribute to your overall progress in the game."
-        },
-        {
-          "question": "What are Hidden Achievements?",
-          "answer": "Hidden Achievements are special achievements that don't reveal their description or image until you unlock them. They add an element of surprise and discovery to the game."
-        },
-        {
-          "question": "Can I track my achievement progress?",
-          "answer": "Yes, you can view all achievements on this page, including which ones you've unlocked and their unlock rates among all players."
-        }
-      ]
-    }
+  "FAQ": {
+    "title": "Frequently Asked Questions",
+    "description": "Common questions about achievements in Escape From Duckov",
+    "items": [
+      {
+        "question": "How do I unlock achievements?",
+        "answer": "Achievements are unlocked by completing specific challenges and objectives in the game. Each achievement has its own requirements that you must meet to unlock it."
+      },
+      {
+        "question": "Do achievements give rewards?",
+        "answer": "Yes, each achievement provides XP points (either 15 or 20 XP) that contribute to your overall progress in the game."
+      },
+      {
+        "question": "What are Hidden Achievements?",
+        "answer": "Hidden Achievements are special achievements that don't reveal their description or image until you unlock them. They add an element of surprise and discovery to the game."
+      },
+      {
+        "question": "Can I track my achievement progress?",
+        "answer": "Yes, you can view all achievements on this page, including which ones you've unlocked and their unlock rates among all players."
+      }
+    ]
   }
 }
-

@@ -1,58 +1,24 @@
 {
-  "mapsPage": {
-    "title": "Escape From Duckov Maps",
-    "subtitle": "Explore the various maps and locations in Escape From Duckov",
-    "viewStats": "Explore Now",
-    "stats": {
-      "total_maps": "Total Maps",
-      "available_maps": "Available Maps"
-    },
-    "filters": {
-      "title": "Filters",
-      "search_placeholder": "Search maps...",
-      "clear": "Clear Filters",
-      "no_results": "No maps found matching your criteria."
-    },
-    "all_maps": {
-      "title": "All Maps",
-      "view_details": "View details",
-      "map_info": "Map Information",
-      "map_name": "Map Name"
-    },
-    "map_detail": {
-      "building": "This map information is being constructed, please try again later.",
-      "back_to_maps": "Back to Maps"
-    },
-    "map_names": {
-      "Warehouse District": "Warehouse District",
-      "Farmstead": "Farmstead",
-      "Detention Site": "Detention Site",
-      "Bunker": "Bunker",
-      "Zone Zero": "Zone Zero",
-      "Storm Zone": "Storm Zone"
-    },
-    "FAQ": {
-      "title": "Frequently Asked Questions",
-      "description": "Common questions about maps in Escape From Duckov",
-      "items": [
-        {
-          "question": "How many maps are available in the game?",
-          "answer": "There are currently 6 maps available in Escape From Duckov, each offering unique challenges and experiences."
-        },
-        {
-          "question": "Can I explore all maps?",
-          "answer": "Yes, you can explore all available maps in the game. Each map has its own distinct environment and gameplay elements."
-        },
-        {
-          "question": "What are the different maps in the game?",
-          "answer": "The game features maps like Warehouse District, Farmstead, Detention Site, Bunker, Zone Zero, and Storm Zone, each with unique characteristics."
-        },
-        {
-          "question": "How do I navigate between maps?",
-          "answer": "Maps can be accessed through the game's navigation system. Each map offers different challenges and objectives to complete."
-        }
-      ]
-    }
+  "FAQ": {
+    "title": "Frequently Asked Questions",
+    "description": "Common questions about maps in Escape From Duckov",
+    "items": [
+      {
+        "question": "How many maps are available in the game?",
+        "answer": "There are currently 6 maps available in Escape From Duckov, each offering unique challenges and experiences."
+      },
+      {
+        "question": "Can I explore all maps?",
+        "answer": "Yes, you can explore all available maps in the game. Each map has its own distinct environment and gameplay elements."
+      },
+      {
+        "question": "What are the different maps in the game?",
+        "answer": "The game features maps like Warehouse District, Farmstead, Detention Site, Bunker, Zone Zero, and Storm Zone, each with unique characteristics."
+      },
+      {
+        "question": "How do I navigate between maps?",
+        "answer": "Maps can be accessed through the game's navigation system. Each map offers different challenges and objectives to complete."
+      }
+    ]
   }
 }
-

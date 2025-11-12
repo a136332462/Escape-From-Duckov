@@ -1,57 +1,28 @@
 {
-  "archivePage": {
-    "title": "Archive Center",
-    "subtitle": "One-stop query for all Escape From Duckov game item information, character descriptions, creature information, combat mechanics and protection systems, helping you quickly understand gameplay and make informed game decisions.",
-    "totalItems": "Total Items",
-    "totalOperators": "Total Operators",
-    "totalCreatures": "Total Creatures",
-    "totalMechanics": "Total Mechanics",
-    "itemsTitle": "Items",
-    "itemsDesc": "Query various game item information, including weapons, armor, consumables, keys, medical supplies, containers, backpacks, electronics, explosives, food, gems, luxury items, intelligence items and more across 18 categories, covering item attributes, sources, acquisition methods and usage tips.",
-    "operatorsTitle": "Operators",
-    "operatorsDesc": "Query all character information, learn about each character's traits, effects and abilities. Includes health, armor, movement speed, damage multipliers and other attribute bonuses to help you choose the character that best suits your playstyle.",
-    "creaturesTitle": "Creatures",
-    "creaturesDesc": "Query NPC information in the game, learn about their locations, business hours, factions, unlock conditions, view items they sell and quests they offer, helping you better interact with the game and acquire resources.",
-    "mechanicsTitle": "Mechanics",
-    "mechanicsDesc": "Query detailed guides for various bosses and leaders, learn about their spawn locations, weapons and skills, attack patterns, weak points, drop items and combat strategies, helping you develop tactics and successfully defeat powerful enemies.",
-    "viewAll": "View All",
-    "topItems": "Top Items",
-    "topOperators": "Top Operators",
-    "topCreatures": "Top Creatures",
-    "topMechanics": "Top Mechanics",
-    "viewAllItems": "View All Items",
-    "viewAllOperators": "View All Operators",
-    "viewAllCreatures": "View All Creatures",
-    "viewAllMechanics": "View All Mechanics",
-    "meta": {
-      "title": "Archive Center - Escape From Duckov",
-      "description": "One-stop query for all Escape From Duckov game item information, character descriptions, creature information, combat mechanics and protection systems, helping you quickly understand gameplay and make informed game decisions."
-    },
-    "FAQ": {
-      "title": "Frequently Asked Questions",
-      "description": "Common questions about the Archive Center",
-      "items": [
-        {
-          "question": "What is the Archive Center?",
-          "answer": "The Archive Center is a comprehensive database providing one-stop access to all Escape From Duckov game information, including item details, character descriptions, creature information, and combat mechanics. It helps players quickly understand gameplay and make informed decisions."
-        },
-        {
-          "question": "How do I search for items in the Archive?",
-          "answer": "Use the Items section to search across 18 categories including weapons, armor, consumables, keys, medical supplies, containers, backpacks, electronics, explosives, food, gems, and luxury items. Each item entry includes attributes, sources, acquisition methods, and usage tips."
-        },
-        {
-          "question": "What information can I find about Operators?",
-          "answer": "The Operators section provides detailed character information including health, armor, movement speed, damage multipliers, and other attribute bonuses. This helps you choose the character that best suits your playstyle, whether you prefer close combat, long-range combat, or balanced gameplay."
-        },
-        {
-          "question": "How do Creatures help me in the game?",
-          "answer": "The Creatures section contains NPC information including locations, business hours, factions, unlock conditions, items they sell, and quests they offer. This information helps you better interact with the game world and efficiently acquire resources."
-        },
-        {
-          "question": "What can I learn from the Mechanics section?",
-          "answer": "The Mechanics section provides detailed guides for various bosses and leaders, including spawn locations, weapons and skills, attack patterns, weak points, drop items, and combat strategies. This helps you develop effective tactics to successfully defeat powerful enemies."
-        }
-      ]
-    }
+  "FAQ": {
+    "title": "Frequently Asked Questions",
+    "description": "Common questions about the Archive Center",
+    "items": [
+      {
+        "question": "What is the Archive Center?",
+        "answer": "The Archive Center is a comprehensive database providing one-stop access to all Escape From Duckov game information, including item details, character descriptions, creature information, and combat mechanics. It helps players quickly understand gameplay and make informed decisions."
+      },
+      {
+        "question": "How do I search for items in the Archive?",
+        "answer": "Use the Items section to search across 18 categories including weapons, armor, consumables, keys, medical supplies, containers, backpacks, electronics, explosives, food, gems, and luxury items. Each item entry includes attributes, sources, acquisition methods, and usage tips."
+      },
+      {
+        "question": "What information can I find about Operators?",
+        "answer": "The Operators section provides detailed character information including health, armor, movement speed, damage multipliers, and other attribute bonuses. This helps you choose the character that best suits your playstyle, whether you prefer close combat, long-range combat, or balanced gameplay."
+      },
+      {
+        "question": "How do Creatures help me in the game?",
+        "answer": "The Creatures section contains NPC information including locations, business hours, factions, unlock conditions, items they sell, and quests they offer. This information helps you better interact with the game world and efficiently acquire resources."
+      },
+      {
+        "question": "What can I learn from the Mechanics section?",
+        "answer": "The Mechanics section provides detailed guides for various bosses and leaders, including spawn locations, weapons and skills, attack patterns, weak points, drop items, and combat strategies. This helps you develop effective tactics to successfully defeat powerful enemies."
+      }
+    ]
   }
 }
