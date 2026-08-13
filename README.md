@@ -5,34 +5,34 @@ Welcome to the **Escape From Duckov Wiki**, your comprehensive resource for all 
 ## Site Overview
 
 - **Site Name:** Escape From Duckov Wiki
-- **URL:** [https://www.escapefromduckov.io](https://www.escapefromduckov.io)
+- **URL:** [https://www.escapefromduckov.com](https://www.escapefromduckov.com)
 - **License:** Content is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); code is licensed under [MIT](https://opensource.org/licenses/MIT).
-- **Sitemap:** [https://www.escapefromduckov.io/sitemap.xml](https://www.escapefromduckov.io/sitemap.xml)
-- **Robots:** [https://www.escapefromduckov.io/robots.txt](https://www.escapefromduckov.io/robots.txt)
+- **Sitemap:** [https://www.escapefromduckov.com/sitemap.xml](https://www.escapefromduckov.com/sitemap.xml)
+- **Robots:** [https://www.escapefromduckov.com/robots.txt](https://www.escapefromduckov.com/robots.txt)
 
 Escape From Duckov Wiki is a community-driven knowledge base that serves as the definitive guide for players seeking comprehensive information about the game. Whether you're a new player looking for basic mechanics or a veteran searching for advanced strategies, our wiki provides accurate, up-to-date content to support your journey.
 
 ## Main Sections & Features
 
 ### Home Page
-Join the Escape From Duckov community! Discover detailed guides, mission maps, and weapon tips. Share strategies, uncover secrets, and survive your escape. Visit: [https://www.escapefromduckov.io](https://www.escapefromduckov.io)
+Join the Escape From Duckov community! Discover detailed guides, mission maps, and weapon tips. Share strategies, uncover secrets, and survive your escape. Visit: [https://www.escapefromduckov.com](https://www.escapefromduckov.com)
 
 ### Archive Section
-One-stop query for all Escape From Duckov game item information, character descriptions, creature information, combat mechanics and protection systems, helping you quickly understand gameplay and make informed game decisions. Visit: [https://www.escapefromduckov.io/archive](https://www.escapefromduckov.io/archive)
+One-stop query for all Escape From Duckov game item information, character descriptions, creature information, combat mechanics and protection systems, helping you quickly understand gameplay and make informed game decisions. Visit: [https://www.escapefromduckov.com/archive](https://www.escapefromduckov.com/archive)
 
-- **Items:** Query game items including weapons, armor, consumables, keys, medical supplies and more across 18 categories. Discover item attributes, sources, acquisition methods and usage tips. Visit: [https://www.escapefromduckov.io/archive/items](https://www.escapefromduckov.io/archive/items)
-- **Operators:** Query character information including traits, effects, abilities, health, armor, movement speed and damage multipliers. Find the perfect operator for your playstyle. Visit: [https://www.escapefromduckov.io/archive/operators](https://www.escapefromduckov.io/archive/operators)
-- **Creatures:** Query NPC information including locations, business hours, factions, unlock conditions, items for sale and quests. Learn to interact with NPCs and acquire resources. Visit: [https://www.escapefromduckov.io/archive/creatures](https://www.escapefromduckov.io/archive/creatures)
-- **Mechanics:** Query boss guides including spawn locations, weapons, skills, attack patterns, weak points, drop items and combat strategies. Master tactics to defeat powerful enemies. Visit: [https://www.escapefromduckov.io/archive/mechanics](https://www.escapefromduckov.io/archive/mechanics)
+- **Items:** Query game items including weapons, armor, consumables, keys, medical supplies and more across 18 categories. Discover item attributes, sources, acquisition methods and usage tips. Visit: [https://www.escapefromduckov.com/archive/items](https://www.escapefromduckov.com/archive/items)
+- **Operators:** Query character information including traits, effects, abilities, health, armor, movement speed and damage multipliers. Find the perfect operator for your playstyle. Visit: [https://www.escapefromduckov.com/archive/operators](https://www.escapefromduckov.com/archive/operators)
+- **Creatures:** Query NPC information including locations, business hours, factions, unlock conditions, items for sale and quests. Learn to interact with NPCs and acquire resources. Visit: [https://www.escapefromduckov.com/archive/creatures](https://www.escapefromduckov.com/archive/creatures)
+- **Mechanics:** Query boss guides including spawn locations, weapons, skills, attack patterns, weak points, drop items and combat strategies. Master tactics to defeat powerful enemies. Visit: [https://www.escapefromduckov.com/archive/mechanics](https://www.escapefromduckov.com/archive/mechanics)
 
 ### Maps
-Explore all maps in Escape From Duckov. Discover Warehouse District, Farmstead, Detention Site, Bunker, Zone Zero, and Storm Zone. Learn about each map's unique features and challenges. Visit: [https://www.escapefromduckov.io/maps](https://www.escapefromduckov.io/maps)
+Explore all maps in Escape From Duckov. Discover Warehouse District, Farmstead, Detention Site, Bunker, Zone Zero, and Storm Zone. Learn about each map's unique features and challenges. Visit: [https://www.escapefromduckov.com/maps](https://www.escapefromduckov.com/maps)
 
 ### Achievements
-Explore all achievements in Escape From Duckov. Track your progress, unlock rewards, and showcase your accomplishments. Discover achievement secrets and strategies. Visit: [https://www.escapefromduckov.io/achievements](https://www.escapefromduckov.io/achievements)
+Explore all achievements in Escape From Duckov. Track your progress, unlock rewards, and showcase your accomplishments. Discover achievement secrets and strategies. Visit: [https://www.escapefromduckov.com/achievements](https://www.escapefromduckov.com/achievements)
 
 ### Everyday Hacks (Articles)
-Get practical guides, tips, and strategies for Escape From Duckov. Learn game mechanics, combat tactics, resource management, and survival tips to master the world of Duckov. Discover mission maps, weapon guides, and share strategies with the community. Visit: [https://www.escapefromduckov.io/articles](https://www.escapefromduckov.io/articles)
+Get practical guides, tips, and strategies for Escape From Duckov. Learn game mechanics, combat tactics, resource management, and survival tips to master the world of Duckov. Discover mission maps, weapon guides, and share strategies with the community. Visit: [https://www.escapefromduckov.com/articles](https://www.escapefromduckov.com/articles)
 
 ### FAQ
 Frequently asked questions covering common topics, troubleshooting, and general game information to help both new and experienced players.
@@ -95,7 +95,7 @@ Support the wiki's continued development and maintenance through our Buy Me a Co
 ### Topic Clusters
 
 #### Cluster 1: Items & Equipment
-- **Core Page:** Escape From Duckov Items ([https://www.escapefromduckov.io/archive/items](https://www.escapefromduckov.io/archive/items))
+- **Core Page:** Escape From Duckov Items ([https://www.escapefromduckov.com/archive/items](https://www.escapefromduckov.com/archive/items))
 - **Supporting Pages:**
   - Weapon stats and comparisons
   - Crafting recipes for gear and equipment
@@ -103,12 +103,12 @@ Support the wiki's continued development and maintenance through our Buy Me a Co
   - Item rarity and drop rates
 - **Internal Linking Strategy:**
   - Link from weapon stats pages to crafting recipes
-  - Link from best loadouts to operator guides ([https://www.escapefromduckov.io/archive/operators](https://www.escapefromduckov.io/archive/operators))
-  - Link from item pages to maps showing resource locations ([https://www.escapefromduckov.io/maps](https://www.escapefromduckov.io/maps))
-  - Cross-reference items with creatures that drop them ([https://www.escapefromduckov.io/archive/creatures](https://www.escapefromduckov.io/archive/creatures))
+  - Link from best loadouts to operator guides ([https://www.escapefromduckov.com/archive/operators](https://www.escapefromduckov.com/archive/operators))
+  - Link from item pages to maps showing resource locations ([https://www.escapefromduckov.com/maps](https://www.escapefromduckov.com/maps))
+  - Cross-reference items with creatures that drop them ([https://www.escapefromduckov.com/archive/creatures](https://www.escapefromduckov.com/archive/creatures))
 
 #### Cluster 2: Game Mechanics & Strategy
-- **Core Page:** Escape From Duckov Mechanics ([https://www.escapefromduckov.io/archive/mechanics](https://www.escapefromduckov.io/archive/mechanics))
+- **Core Page:** Escape From Duckov Mechanics ([https://www.escapefromduckov.com/archive/mechanics](https://www.escapefromduckov.com/archive/mechanics))
 - **Supporting Pages:**
   - Base-building tips and optimal layouts
   - Combat system deep dive
@@ -116,9 +116,9 @@ Support the wiki's continued development and maintenance through our Buy Me a Co
   - Skill progression and optimization
 - **Internal Linking Strategy:**
   - Link from base-building tips to resource farming guides
-  - Link from combat mechanics to operator ability guides ([https://www.escapefromduckov.io/archive/operators](https://www.escapefromduckov.io/archive/operators))
-  - Link from resource guides to map pages ([https://www.escapefromduckov.io/maps](https://www.escapefromduckov.io/maps))
-  - Connect mechanics pages to relevant achievement guides ([https://www.escapefromduckov.io/achievements](https://www.escapefromduckov.io/achievements))
+  - Link from combat mechanics to operator ability guides ([https://www.escapefromduckov.com/archive/operators](https://www.escapefromduckov.com/archive/operators))
+  - Link from resource guides to map pages ([https://www.escapefromduckov.com/maps](https://www.escapefromduckov.com/maps))
+  - Connect mechanics pages to relevant achievement guides ([https://www.escapefromduckov.com/achievements](https://www.escapefromduckov.com/achievements))
 
 ## Performance & Usability
 
@@ -145,20 +145,20 @@ Support the wiki's continued development and maintenance through our Buy Me a Co
   "@context": "https://schema.org",
   "@type": "WebSite",
   "name": "Escape From Duckov Wiki",
-  "url": "https://www.escapefromduckov.io",
+  "url": "https://www.escapefromduckov.com",
   "description": "Comprehensive wiki and guide for Escape From Duckov game, featuring items, operators, creatures, mechanics, maps, and achievements.",
   "publisher": {
     "@type": "Organization",
     "name": "Escape From Duckov Wiki",
-    "url": "https://www.escapefromduckov.io",
+    "url": "https://www.escapefromduckov.com",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://www.escapefromduckov.io/logo.png"
+      "url": "https://www.escapefromduckov.com/logo.png"
     }
   },
   "potentialAction": {
     "@type": "SearchAction",
-    "target": "https://www.escapefromduckov.io/search?q={search_term_string}",
+    "target": "https://www.escapefromduckov.com/search?q={search_term_string}",
     "query-input": "required name=search_term_string"
   }
 }
@@ -169,16 +169,16 @@ Support the wiki's continued development and maintenance through our Buy Me a Co
 Our wiki supports multiple languages to serve a global audience. We utilize proper `hreflang` attributes and language-specific URLs to help search engines understand and serve the correct language version to users.
 
 ### Supported Languages
-- **English (en):** Primary language, available at [https://www.escapefromduckov.io](https://www.escapefromduckov.io)
-- **Chinese Simplified (zh-CN):** Available at [https://www.escapefromduckov.io/zh](https://www.escapefromduckov.io/zh)
-- **Japanese (ja):** Available at [https://www.escapefromduckov.io/ja](https://www.escapefromduckov.io/ja)
+- **English (en):** Primary language, available at [https://www.escapefromduckov.com](https://www.escapefromduckov.com)
+- **Chinese Simplified (zh-CN):** Available at [https://www.escapefromduckov.com/zh](https://www.escapefromduckov.com/zh)
+- **Japanese (ja):** Available at [https://www.escapefromduckov.com/ja](https://www.escapefromduckov.com/ja)
 
 ### Hreflang Implementation
 ```html
-<link rel="alternate" hreflang="zh-CN" href="https://www.escapefromduckov.io/zh">
-<link rel="alternate" hreflang="en" href="https://www.escapefromduckov.io">
-<link rel="alternate" hreflang="ja" href="https://www.escapefromduckov.io/ja">
-<link rel="alternate" hreflang="x-default" href="https://www.escapefromduckov.io">
+<link rel="alternate" hreflang="zh-CN" href="https://www.escapefromduckov.com/zh">
+<link rel="alternate" hreflang="en" href="https://www.escapefromduckov.com">
+<link rel="alternate" hreflang="ja" href="https://www.escapefromduckov.com/ja">
+<link rel="alternate" hreflang="x-default" href="https://www.escapefromduckov.com">
 ```
 
 ### Content Localization
@@ -219,7 +219,7 @@ Our wiki supports multiple languages to serve a global audience. We utilize prop
 We maintain regular updates to ensure all information remains accurate and current with the latest game versions. Major updates and new content additions are documented to help users stay informed.
 
 ### Feedback Channels
-- **Email:** support@escapefromduckov.io
+- **Email:** support@escapefromduckov.com
 - **GitHub:** [https://github.com/a136332462/Escape-From-Duckov](https://github.com/a136332462/Escape-From-Duckov)
 - **Community Contributions:** We welcome community feedback and contributions to improve the wiki
 
@@ -232,7 +232,7 @@ We maintain regular updates to ensure all information remains accurate and curre
 ## Contact & Credits
 
 ### Contact Information
-- **Email:** support@escapefromduckov.io
+- **Email:** support@escapefromduckov.com
 - **GitHub Repository:** [https://github.com/a136332462/Escape-From-Duckov](https://github.com/a136332462/Escape-From-Duckov)
 - **Support the Project:** [Buy Me a Coffee](https://buymeacoffee.com/quinn_sw) - [https://buymeacoffee.com/quinn_sw](https://buymeacoffee.com/quinn_sw)
 
